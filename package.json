@@ -1,0 +1,5 @@
+{
+  "name": "zopon",
+  "version": "0.1.0",
+  "description": "Vtimezone check checks for calendar files (typescript, single file, no dependencies)"
+}
